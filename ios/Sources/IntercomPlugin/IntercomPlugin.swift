@@ -66,7 +66,7 @@ public class IntercomPlugin: CAPPlugin, CAPBridgedPlugin {
         guard let deviceToken = notification.object as? Data else {
             return
         }
-        Intercom.setDeviceToken(deviceToken)
+        Intercom.setDeviceToken(deviceToken, completion: nil)
     }
 
     @objc func loadWithKeys(_ call: CAPPluginCall) {
